@@ -120,7 +120,7 @@ export const HOBBIES = [
   },
   {
     title: 'reading',
-    body: 'my favorite books/series: The Stormlight Archive, 3-Body Problem, The Poppy War, Harry Potter and the Methods of Rationality, House of Leaves.',
+    body: 'my favorite books/series: The Stormlight Archive, 3-Body Problem, The Poppy War, Harry Potter and the Methods of Rationality, House of Leaves',
     image: books,
     imageAlt: 'Books I like',
     fit: 'contain' as const,
@@ -132,21 +132,21 @@ export const PROJECTS = [
   {
     title: 'Hyperion',
     year: '2026',
-    desc: 'Marketplace that tackles food waste for farms, lost profit for farmers, and access to fresh produce for low-income households.',
+    desc: 'Marketplace that tackles food waste for farms, lost profit for farmers, and access to fresh produce for low-income households',
     link: 'https://www.youtube.com/watch?v=c2fOL3o77h4',
     linkLabel: 'Watch demo',
   },
   {
     title: 'Root to Recipe',
     year: '2026',
-    desc: 'Recipe-search platform to find recipes, locate nearby grocery stores, and view a blended environmental score.',
+    desc: 'Recipe-search platform to find recipes, locate nearby grocery stores, and view a blended environmental score',
     link: 'https://www.youtube.com/watch?v=VfJMw2h7dlI',
     linkLabel: 'Watch demo',
   },
   {
     title: 'Toki Pona Explained',
     year: '2026',
-    desc: 'An informative webpage explaining the conlang toki pona — built so I could share one of my hobbies.',
+    desc: 'informative website for the conlang toki pona-- made because people kept asking me what toki pona wasc',
     link: 'https://tp-website-neon.vercel.app/',
     linkLabel: 'Visit site',
   },
