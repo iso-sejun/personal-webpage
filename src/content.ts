@@ -146,7 +146,7 @@ export const PROJECTS = [
   {
     title: 'Toki Pona Explained',
     year: '2026',
-    desc: 'informative website for the conlang toki pona-- made because people kept asking me what toki pona wasc',
+    desc: 'informative website for the conlang toki pona-- made because people kept asking me what toki pona was',
     link: 'https://tp-website-neon.vercel.app/',
     linkLabel: 'Visit site',
   },
